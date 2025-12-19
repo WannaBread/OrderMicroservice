@@ -1,0 +1,14 @@
+﻿syntax = "proto3";
+
+package OrderService;
+
+option csharp_namespace = "Presentation.Grpc";
+
+enum OrderHistoryItemKind {
+  ORDER_HISTORY_ITEM_KIND_UNSPECIFIED = 0;
+  ORDER_HISTORY_ITEM_KIND_CREATED = 1;
+  ORDER_HISTORY_ITEM_KIND_ITEM_ADDED = 2;
+  ORDER_HISTORY_ITEM_KIND_ITEM_REMOVED = 3;
+  ORDER_HISTORY_ITEM_KIND_STATE_CHANGED = 4;
+  ORDER_HISTORY_ITEM_KIND_STATE_Changed_IN_PROCESS = 5;
+}

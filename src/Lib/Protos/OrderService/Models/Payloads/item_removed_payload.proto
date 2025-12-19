@@ -1,0 +1,9 @@
+﻿syntax = "proto3";
+
+package OrderService;
+
+option csharp_namespace = "Presentation.Grpc";
+
+message ItemRemovedPayload {
+  int64 product_id = 1;
+}

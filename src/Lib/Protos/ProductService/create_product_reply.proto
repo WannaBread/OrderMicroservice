@@ -1,0 +1,9 @@
+﻿syntax = "proto3";
+
+package ProductService;
+
+option csharp_namespace = "Presentation.Grpc";
+
+message CreateProductReply {
+  int64 id = 1;
+}

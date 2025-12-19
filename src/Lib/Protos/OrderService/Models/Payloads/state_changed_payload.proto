@@ -1,0 +1,11 @@
+﻿syntax = "proto3";
+import "OrderService/Models/order_state.proto";
+
+package OrderService;
+
+option csharp_namespace = "Presentation.Grpc";
+
+message StateChangedPayload {
+  OrderState old_state = 1;
+  OrderState new_state = 2;
+}

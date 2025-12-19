@@ -1,0 +1,32 @@
+﻿syntax = "proto3";
+
+package OrderService;
+
+option csharp_namespace = "Presentation.Grpc";
+
+
+
+import "OrderService/Replies/add_product_to_order_reply.proto";
+import "OrderService/Replies/create_order_reply.proto";
+import "OrderService/Replies/delete_product_from_order_reply.proto";
+import "OrderService/Replies/complete_order_reply.proto";
+import "OrderService/Replies/process_order_reply.proto";
+import "OrderService/Replies/cancel_order_reply.proto";
+import "OrderService/Replies/get_order_history_reply.proto";
+import "OrderService/Requests/add_product_to_order_request.proto";
+import "OrderService/Requests/create_order_request.proto";
+import "OrderService/Requests/delete_product_from_order_request.proto";
+import "OrderService/Requests/process_order_request.proto";
+import "OrderService/Requests/complete_order_request.proto";
+import "OrderService/Requests/cancel_order_request.proto";
+import "OrderService/Requests/get_order_history_request.proto";
+
+service OrderService {
+  rpc CreateOrder(CreateOrderRequest) returns (CreateOrderReply);
+  rpc AddProductToOrder(AddProductToOrderRequest) returns (AddProductToOrderReply);
+  rpc DeleteProductFromOrder(DeleteProductFromOrderRequest) returns (DeleteProductFromOrderReply);
+  rpc ProcessOrder(ProcessOrderRequest) returns (ProcessOrderReply);
+  rpc CompleteOrder(CompleteOrderRequest) returns (CompleteOrderReply);
+  rpc CancelOrder(CancelOrderRequest) returns (CancelOrderReply);
+  rpc GetOrderHistory(GetOrderHistoryRequest) returns (GetOrderHistoryReply);
+}

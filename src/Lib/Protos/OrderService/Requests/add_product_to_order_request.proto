@@ -1,0 +1,11 @@
+﻿syntax = "proto3";
+
+package OrderService;
+
+option csharp_namespace = "Presentation.Grpc";
+
+message AddProductToOrderRequest {
+  int64 order_id = 1;
+  int64 product_id = 2;
+  int32 quantity = 3;
+}

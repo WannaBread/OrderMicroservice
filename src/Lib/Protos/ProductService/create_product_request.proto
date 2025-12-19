@@ -1,0 +1,10 @@
+﻿syntax = "proto3";
+
+package ProductService;
+
+option csharp_namespace = "Presentation.Grpc";
+
+message CreateProductRequest {
+  string name = 1;
+  float price = 2;
+}

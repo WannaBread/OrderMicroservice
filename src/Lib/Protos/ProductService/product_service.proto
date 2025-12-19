@@ -1,0 +1,11 @@
+﻿syntax = "proto3";
+import "ProductService/create_product_request.proto";
+import "ProductService/create_product_reply.proto";
+
+package ProductService;
+
+option csharp_namespace = "Presentation.Grpc";
+
+service ProductService{
+  rpc CreateProduct(CreateProductRequest) returns (CreateProductReply);
+}

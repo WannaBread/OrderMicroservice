@@ -1,0 +1,12 @@
+﻿syntax = "proto3";
+
+package OrderService;
+
+option csharp_namespace = "Presentation.Grpc";
+
+import "google/protobuf/timestamp.proto";
+
+message OrderCreatedPayload {
+  google.protobuf.Timestamp created_at = 1;
+  string created_by = 2;
+}

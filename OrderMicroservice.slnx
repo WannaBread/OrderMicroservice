@@ -1,0 +1,12 @@
+﻿<Solution>
+  <Folder Name="/src/">
+      <Project Path="src\Core\Core.csproj" Type="Classic C#" />
+      <Project Path="src\Gateway\Gateway.csproj" Type="Classic C#" />
+      <Project Path="src\Infrastructure\Infrastructure.csproj" Type="Classic C#" />
+      <Project Path="src\KafkaCore\KafkaCore.csproj" Type="Classic C#" />
+      <Project Path="src\Kafka\Kafka.csproj" Type="Classic C#" />
+      <Project Path="src\Lib\Lib.csproj" Type="Classic C#" />
+      <Project Path="src\Presentation\Presentation.csproj" Type="Classic C#" />
+      <File Path="src\docker-compose.yaml" />
+  </Folder>
+</Solution>

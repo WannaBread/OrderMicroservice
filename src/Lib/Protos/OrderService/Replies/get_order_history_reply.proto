@@ -1,0 +1,14 @@
+syntax = "proto3";
+import "OrderService/Models/order_history_item.proto";
+
+package OrderService;
+
+option csharp_namespace = "Presentation.Grpc";
+
+message GetOrderHistoryReply {
+  repeated OrderHistoryItem items = 1;
+  int32 total_count = 2;
+  int32 page_number = 3;
+  int32 page_size = 4;
+  int32 total_pages = 5;
+}

@@ -1,0 +1,29 @@
+﻿syntax = "proto3";
+
+package OrderService;
+
+option csharp_namespace = "Presentation.Grpc";
+
+import "google/protobuf/timestamp.proto";
+import "OrderService/Models/Payloads/item_added_payload.proto";
+import "OrderService/Models/order_history_item_kind.proto";
+import "OrderService/Models/Payloads/order_created_payload.proto";
+import "OrderService/Models/Payloads/item_removed_payload.proto";
+import "OrderService/Models/Payloads/state_changed_payload.proto";
+import "OrderService/Models/Payloads/state_changed_in_process_payload.proto";
+
+
+message OrderHistoryItem {
+  int64 order_history_item_id = 1;
+  int64 order_id = 2;
+  google.protobuf.Timestamp order_history_item_created_at = 3;
+  OrderHistoryItemKind order_history_item_kind = 4;
+  
+  oneof order_history_item_payload {
+    OrderCreatedPayload created_payload = 5;
+    ItemAddedPayload item_added_payload = 6;
+    ItemRemovedPayload item_removed_payload = 7;
+    StateChangedPayload state_changed_payload = 8;
+    StateChangedInProcessPayload state_changed_in_process_payload = 9;
+  }
+}

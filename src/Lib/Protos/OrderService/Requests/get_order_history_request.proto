@@ -1,0 +1,11 @@
+﻿syntax = "proto3";
+
+package OrderService;
+
+option csharp_namespace = "Presentation.Grpc";
+
+message GetOrderHistoryRequest {
+  int64 order_id = 1;
+  int32 page_number = 2;
+  int32 page_size = 3;
+}
